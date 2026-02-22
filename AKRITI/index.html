@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <title>Akriti</title>
+  </head>
+  <body>
+    <nav>
+      <h1>Akriti</h1>
+
+      <div class="menu">
+        <a href="#">About</a>
+        <a href="#">Profile</a>
+      </div>
+
+    </nav>
+
+    <div id="app">
+      <div class="toolBar">
+        <h2>ToolBar</h2>
+        <div class="tool">
+          <button data-tool="rect">Add Rectangle</button>
+          <button data-tool="text">Add text</button>
+          <button data-tool="save">Save</button>
+          <button data-tool="export">Export HTML</button>
+          <button data-tool="delete">Delete</button>
+        </div>
+        <div class="div">
+          <h2 class="heading">Layers</h2>
+          <div class="layers"></div>
+        </div>
+      </div>
+
+      <main>
+        <div class="canvas" id="canvas"></div>
+      </main>
+
+      <div class="properties">
+        <h2>Properties</h2>
+        <div class="controls">
+          <div class="control">
+            <label for="width">Width</label>
+            <input id="width" type="number" placeholder="Enter width" />
+          </div>
+
+          <div class="control">
+            <label for="height">Height</label>
+            <input id="height" type="number" placeholder="Enter height" />
+          </div>
+
+          <div class="control">
+            <label for="rotation">Rotation</label>
+            <input
+              data-rotate="0"
+              id="rotation"
+              type="number"
+              placeholder="Enter rotation"
+            />
+          </div>
+
+          <div class="control">
+            <label for="text">Text</label>
+            <input id="text" type="text" placeholder="Enter text" />
+          </div>
+
+          <div class="control">
+            <label>Background</label>
+            <input id="color" type="color" />
+          </div>
+
+          <div class="control">
+            <label>Text Color</label>
+            <input id="Textcolor" type="color" />
+          </div>
+
+          <div class="control">
+            <label for="zindex">Z-Index</label>
+            <input id="zindex" type="number" placeholder="Enter z-index" />
+          </div>
+
+          <div class="control">
+            <label for="radius">Border R</label>
+            <input id="radius" type="number" placeholder="px" />
+          </div>
+
+          <div class="control">
+            <label for="Text-Size">Text-Size</label>
+            <input id="Text-Size" type="number" placeholder="px" />
+          </div>
+
+          <div class="control">
+            <label for="Text-Weight">Text-Weight</label>
+            <input id="Text-Weight" type="number" min="100" max="900" step="100" placeholder="100 - 900" value="100"/>
+          </div>
+          
+        </div>
+      </div>
+
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
